@@ -1,0 +1,16 @@
+:root { color-scheme: light; --inchiostro: #1f2a44; --tenue: #5b6475; --filo: #d6d9e0; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 16px; background: #fbfaf7; color: var(--inchiostro);
+       font: 17px/1.55 Georgia, "Noto Serif", serif; }
+main { max-width: 38rem; margin: 0 auto; padding-block: 2.5rem 3rem; }
+.collana { margin: 0; font: 600 0.8rem/1.2 system-ui, sans-serif; letter-spacing: 0.14em;
+           text-transform: uppercase; color: var(--tenue); }
+h1 { margin: 0.3rem 0 1.4rem; font-size: 1.7rem; line-height: 1.2; }
+audio { width: 100%; margin: 0.5rem 0 0.8rem; }
+a { color: inherit; }
+.elenco { padding-left: 1.2rem; font-size: 1.1rem; }
+.lingue { list-style: none; padding: 0; margin: 1.6rem 0; border-top: 1px solid var(--filo); }
+.lingue li { padding: 0.55rem 0; border-bottom: 1px solid var(--filo); }
+.lingue li[lang="ar"] { font-family: "Noto Naskh Arabic", "Amiri", serif; font-size: 1.15rem; }
+.lingue li[lang="zh-Hans"] { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif; }
+.nota { font-size: 0.85rem; color: var(--tenue); }
