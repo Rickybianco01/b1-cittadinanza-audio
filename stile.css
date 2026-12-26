@@ -16,9 +16,9 @@ a { color: inherit; }
 .nota { font-size: 0.85rem; color: var(--tenue); }
 h2 { margin: 2rem 0 0.6rem; font-size: 1.25rem; }
 h3 { margin: 1.2rem 0 0.4rem; font-size: 1.05rem; }
-.recensioni { margin: 2rem 0 1.4rem; padding: 1rem 1.2rem; border: 1px solid var(--filo);
+.recensioni, .seguito { margin: 2rem 0 1.4rem; padding: 1rem 1.2rem; border: 1px solid var(--filo);
               border-radius: 8px; background: #fff; }
-.recensioni h2 { margin-top: 0; }
-.recensioni p { margin: 0.3rem 0; }
+.recensioni h2, .seguito h2 { margin-top: 0; }
+.recensioni p, .seguito p { margin: 0.3rem 0; }
 .recensioni p[lang="ar"] { font-family: "Noto Naskh Arabic", "Amiri", serif; font-size: 1.1rem; }
 .recensioni p[lang="zh-Hans"] { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif; }
