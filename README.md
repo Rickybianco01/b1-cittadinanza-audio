@@ -4,4 +4,4 @@ Registrazioni dei test di ascolto delle simulazioni del libro, servite con GitHu
 Ogni codice QR del libro punta alla pagina della simulazione, per esempio `sim01/`.
 
 Materiale non ufficiale, non collegato agli enti certificatori. Voci sintetiche generate con
-Azure AI Speech (voci HD italiane Isabella, Alessio e Giuseppe).
+ElevenLabs.
